@@ -37,14 +37,14 @@ All widgets should answer the following questions:
 
 ### List of Current Widgets
 
-**General info**
-**Load Average**
-**RAM**
-**Disk Usage**
-**Users**
-**Software**
-**IP**
-**Internet Speed**
-**Online**
-**Processes**
-**Logs - TBD**
+* General info
+* Load Average
+* RAM
+* Disk Usage
+* Users
+* Software
+* IP
+* Internet Speed
+* Online
+* Processes
+* Logs
