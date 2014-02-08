@@ -8,7 +8,7 @@ This project is a drop-in, minimal-dependency web dashboard for linux servers. I
 * [Demo](http://afaq.dreamhosters.com/linux-dash/)
 * [Project Goals](#wiki-project-goals)
 * [Documentation](#wiki-documentation)
-* [Dependencies](https://github.com/afaqurk/linux-dash/wiki/Dependencies)
+* [Dependencies](#wiki-dependencies)
 
 ## Project Goals
 
@@ -48,3 +48,8 @@ All widgets should answer the following questions:
 * Online
 * Processes
 * Logs
+
+## Dependencies
+
+* Apache (configured to use PHP)
+* PHP 5 (with cURL library installed and enabled)
