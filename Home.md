@@ -7,7 +7,7 @@ This project is a drop-in, minimal-dependency web dashboard for linux servers. I
 
 * [Demo](http://afaq.dreamhosters.com/linux-dash/)
 * [Project Goals](https://github.com/afaqurk/linux-dash/wiki/#wiki-project-goals)
-* [Documentation](https://github.com/afaqurk/linux-dash/wiki/Documentation)
+* [Documentation](https://github.com/afaqurk/linux-dash/wiki/#wiki-documentation)
 * [Dependencies](https://github.com/afaqurk/linux-dash/wiki/Dependencies)
 
 ## Project Goals
