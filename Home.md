@@ -50,4 +50,4 @@ All widgets should answer the following questions:
 ## Dependencies
 
 * Apache (configured to use PHP)
-* PHP 5 (with cURL library installed and enabled)
+* PHP 5, `php5-json`, `php5-curl`
