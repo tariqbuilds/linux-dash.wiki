@@ -49,5 +49,5 @@ All widgets should answer the following questions:
 
 ## Dependencies
 
-* Apache (configured to use PHP)
+* Web server configured for PHP
 * PHP 5, `php5-json`, `php5-curl`
