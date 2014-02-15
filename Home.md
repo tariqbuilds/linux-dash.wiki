@@ -50,4 +50,4 @@ All widgets should answer the following questions:
 ## Dependencies
 
 * Web server configured for PHP
-* PHP 5, `php5-json`, `php5-curl`
+* PHP 5, `php5-json`
