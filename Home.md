@@ -1,8 +1,8 @@
-Welcome to the linux-dash wiki!
+Welcome to the [linux-dash](http://linuxdash.com/) wiki!
 
 This project is a drop-in, minimal-dependency web dashboard for linux servers. It provides a web interface for useful linux server information and statistics. 
 
-[Try out the demo!](http://afaq.dreamhosters.com/linux-dash/)
+[Try out the demo!](http://linuxdash.com/demo.html)
 
 * [Project Goals](#wiki-project-goals)
 * [Documentation](#wiki-documentation)
