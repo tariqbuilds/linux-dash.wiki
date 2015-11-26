@@ -1,8 +1,8 @@
-Welcome to the [linux-dash](http://linuxdash.com/) wiki!
+Welcome to the [linux-dash](http://linuxdash.afaqtariq.com/) wiki!
 
 This project is a drop-in, minimal-dependency web dashboard for linux servers. It provides a web interface for useful linux server information and statistics. 
 
-[Try out the demo!](http://linuxdash.com/demo.html)
+[Try out the demo!](http://linuxdash.afaqtariq.com)
 
 * [Project Goals](#wiki-project-goals)
 * [Documentation](#wiki-documentation)
@@ -17,13 +17,10 @@ This project is a drop-in, minimal-dependency web dashboard for linux servers. I
 * Support for:
   * OS / Linux versions: Debian 6+, RHEL, Fedora, Ubuntu 11.04+, Mint/CentOS
   * Browsers: Chrome, Safari, Firefox. (latest major releases)
-  * Back-end: PHP 5.3+, BASH
-* Easily digest-able documentation for application and each widget
-* Modular approach to JS code
 
 ## Documentation
 
-## Stack
+### Stack
 
 * **Backend**: Shell scripts 
  * Located in [/server/modules/shell_files](https://github.com/afaqurk/linux-dash/tree/master/server/modules/shell_files)
@@ -35,14 +32,6 @@ This project is a drop-in, minimal-dependency web dashboard for linux servers. I
  * Located in [/js](https://github.com/afaqurk/linux-dash/tree/master/js)
  
 This application is written in shell scripted back-end, AngularJS front-end (bootstrap, jquery), and very simple middle-ware to allow support for Node.js, PHP, Go, and Python.
-
-
-### Contribute
-All widgets should answer the following questions:
-  * What data does it display?
-  * List of all back-end files this functionality uses (sh directory)
-  * How does it obtain that data (shell command, php parses system file, etc.)
-  * Any assumptions/predictive calculations made? If so, please explain briefly
 
 ### List of Current Widgets
 
@@ -57,8 +46,3 @@ All widgets should answer the following questions:
 * Online
 * Processes
 * Logs
-
-## Dependencies
-
-* Web server configured for PHP
-* PHP 5, `php5-json`
