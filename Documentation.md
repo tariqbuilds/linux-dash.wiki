@@ -1,33 +1,14 @@
 ## Stack
-This application is written in with a PHP/shell scripted back-end, and uses AJAXY front-end (bootstrap, jquery) to display the dashboard.
+
+* **Backend**: Shell scripts 
+ * Located in [/server/modules/shell_files](https://github.com/afaqurk/linux-dash/tree/master/server/modules/shell_files)
+* **Middleware**: Node.js, PHP, Go, Python
+ * Located in [/server](https://github.com/afaqurk/linux-dash/tree/master/server)
+ * Serve as simple routers to the shell scripts
+ * Only one platform can be used at a time
+* **Front-end**: AngularJS app 
+ * Located in [/js](https://github.com/afaqurk/linux-dash/tree/master/js)
+ 
+This application is written in shell scripted back-end, AngularJS front-end (bootstrap, jquery), and very simple middle-ware to allow support for Node.js, PHP, Go, and Python.
 
 ## Contribute
-### All widgets should answer the following questions:
-  * What data does it display?
-  * List of all back-end files this functionality uses (sh directory)
-  * How does it obtain that data (shell command, php parses system file, etc.)
-  * Any assumptions/predictive calculations made? If so, please explain briefly
-
-## List of Current Widgets
-
-**General info** - Displays general information about the server: OS info (linux flavor + linux version), Uptime, and hostname.
-
-**Load Average**
-
-**RAM**
-
-**Disk Usage**
-
-**Users**
-
-**Software**
-
-**IP**
-
-**Internet Speed**
-
-**Online**
-
-**Processes**
-
-**Logs - TBD**
