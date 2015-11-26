@@ -10,5 +10,3 @@
  * Located in [/js](https://github.com/afaqurk/linux-dash/tree/master/js)
  
 This application is written in shell scripted back-end, AngularJS front-end (bootstrap, jquery), and very simple middle-ware to allow support for Node.js, PHP, Go, and Python.
-
-## Contribute
