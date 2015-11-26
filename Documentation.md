@@ -6,7 +6,6 @@ This project is a drop-in, minimal-dependency web dashboard for linux servers. I
 
 * [Project Goals](#wiki-project-goals)
 * [Documentation](#wiki-documentation)
-* [Dependencies](#wiki-dependencies)
 
 ## Project Goals
 
