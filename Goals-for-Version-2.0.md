@@ -1,4 +1,3 @@
-## Goals for v2.0
 - [x] Backend ported to ~~Python~~ shell scripts & python from PHP
 - [x] Add config file
 - [x] Segregate core code-base and modules
