@@ -24,7 +24,7 @@ Or download it **[here](https://github.com/afaqurk/linux-dash/archive/master.zip
 Linux Dash can be run in: <u>Node.js</u>, PHP, Go, or Python. 
 <br/>
 <sub>
-* Node.js is the recommended platform since it supports webockets.
+* Node.js is the recommended platform since it supports websockets.
 </sub>
 </h6>
 
