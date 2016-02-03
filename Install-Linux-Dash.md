@@ -1,13 +1,18 @@
 
 ## Table of Contents
-- [**Step 1:** Download](#step-1-download-linux-dash)
-- [**Step 2:** Secure](#step-2-secure-linux-dash)
-- [**Step 3:** Start Linux Dash](#step-3-start-linux-dash)
+- [Install with YunoHost](#install-with-yunohost)
+- [Install manually](#install-manually)
+ - [**Step 1:** Download](#step-1-download-linux-dash)
+ - [**Step 2:** Secure](#step-2-secure-linux-dash)
+ - [**Step 3:** Start Linux Dash](#step-3-start-linux-dash)
 
 ### Install with YunoHost
-[Linux-Dash is package](https://github.com/M5oul/linuxdash_ynh) for YunoHost distribution.
+[A package for Linux-Dash](https://github.com/M5oul/linuxdash_ynh) is done for [YunoHost distribution](https://yunohost.org/).
+```bash
+sudo yunohost app install https://github.com/M5oul/linuxdash_ynh
+```
 
-### Install Manually
+### Install manually
 #### Step 1: Download Linux Dash
 
 Clone the git repo
