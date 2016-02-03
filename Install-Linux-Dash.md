@@ -44,7 +44,7 @@ Start Linux Dash
 node server/
 ```
 
-Default port for Linux Dash is 80. You may change this in [server/index.js on line 8](https://github.com/afaqurk/linux-dash/blob/master/server/index.js#L8)
+Default port for Linux Dash is 80. You may change this in [server/index.js on line 9](https://github.com/afaqurk/linux-dash/blob/master/server/index.js#L9)
 
 <br/>
 ##### PHP
