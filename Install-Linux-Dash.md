@@ -4,11 +4,11 @@
 - [**Step 2:** Secure](#step-2-secure-linux-dash)
 - [**Step 3:** Start Linux Dash](#step-3-start-linux-dash)
 
-## Install with YunoHost
+### Install with YunoHost
 [Linux-Dash is package](https://github.com/M5oul/linuxdash_ynh) for YunoHost distribution.
 
-## Install Manually
-### Step 1: Download Linux Dash
+### Install Manually
+#### Step 1: Download Linux Dash
 
 Clone the git repo
 ```sh
@@ -19,12 +19,12 @@ Or download it **[here](https://github.com/afaqurk/linux-dash/archive/master.zip
 
 <br/>
 
-### Step 2: Secure Linux Dash
+#### Step 2: Secure Linux Dash
 
 **It is strongly recommended** that all Linux Dash installations be protected via a security measure of your choice.
 
 <br/>
-### Step 3: Start Linux Dash
+#### Step 3: Start Linux Dash
 <h6 align="center">
 Linux Dash can be run in: <u>Node.js</u>, PHP, Go, or Python. 
 <br/>
