@@ -17,6 +17,8 @@ Or download it **[here](https://github.com/afaqurk/linux-dash/archive/master.zip
 
 <br/>
 
+<hr/>
+
 #### Step 2: Secure Linux Dash
 
 **It is strongly recommended** that all Linux Dash installations be protected via a security measure of your choice.
