@@ -6,6 +6,9 @@
  - [**Step 3:** Start Linux Dash](#step-3-start-linux-dash)
 
 ### Install Manually
+
+<hr/>
+
 #### Step 1: Download Linux Dash
 
 Clone the git repo
@@ -15,15 +18,14 @@ git clone https://github.com/afaqurk/linux-dash.git
 
 Or download it **[here](https://github.com/afaqurk/linux-dash/archive/master.zip)**.
 
-<br/>
-
 <hr/>
 
 #### Step 2: Secure Linux Dash
 
 **It is strongly recommended** that all Linux Dash installations be protected via a security measure of your choice.
 
-<br/>
+<hr/>
+
 #### Step 3: Start Linux Dash
 <h6 align="center">
 Linux Dash can be run in: <u>Node.js</u>, PHP, Go, or Python. 
