@@ -1,11 +1,11 @@
 
 ## Table of Contents
-- [Install manually](#install-manually)
+- [Install](#install)
  - [**Step 1:** Download](#step-1-download-linux-dash)
  - [**Step 2:** Secure](#step-2-secure-linux-dash)
  - [**Step 3:** Start Linux Dash](#step-3-start-linux-dash)
 
-### Install Manually
+### Install
 
 <hr/>
 
