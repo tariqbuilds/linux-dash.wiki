@@ -70,4 +70,4 @@ go run index.go
 To build a binary, run `go build && ./server -h`. See [@tehbilly](https://github.com/sergeifilippov)'s notes [here](https://github.com/afaqurk/linux-dash/pull/281) for binary usage options
 
 ##### Python
-Run `./python-server.py` will run a server on 8081 port.
+Run `./python-server.py` will run a server on port 80.
