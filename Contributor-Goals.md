@@ -1,5 +1,3 @@
-# Target Milestiones
-
 #### Step 1
 * [ ] Refactor JS code
 * [ ] Minify front-end assets
