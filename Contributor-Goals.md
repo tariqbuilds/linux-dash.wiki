@@ -3,6 +3,7 @@
 * [ ] Minify front-end assets
 * [ ] Add gulpfile to help contributors get up-and-running
 * [ ] Cache angular templates to avoid footprint of multiple template files
+* [ ] Move templates directory to `js/`
 * [ ] Remove `composer.json`
 
 #### Step 2
