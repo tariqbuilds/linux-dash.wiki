@@ -1,15 +1,15 @@
 #### Step 1
 * [ ] Refactor JS code
-* [ ] Minify front-end assets
-* [ ] Add gulpfile to help contributors get up-and-running
+* [x] Minify front-end assets
+* [x] Add gulpfile to help contributors get up-and-running
 * [ ] Cache angular templates to avoid footprint of multiple template files
 * [ ] Move templates directory to `js/`
-* [ ] Remove `composer.json`
+* [x] Remove `composer.json`
 
 #### Step 2
 * [ ] C++ server support
 * [ ] C++ Binary server
-* [ ] update & move python server to `server/`
+* [x] update & move python server to `server/`
 
 #### Step 3
 * [ ] Create a landing page for linux-dash on GitHub Pages
