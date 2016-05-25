@@ -14,8 +14,8 @@
 #### Step 3
 * [ ] Create a landing page for linux-dash on GitHub Pages
 * [ ] Create mock data service for demo (currently using personal $$ on demo server)
-* [ ] Minimize images in project
-* [ ] Remove current animations
+* [x] Minimize images in project
+* [x] Remove current animations
 
 #### Step 4
 Add UI element(s) to:
