@@ -2,8 +2,8 @@
 * [ ] Refactor JS code
 * [x] Minify front-end assets
 * [x] Add gulpfile to help contributors get up-and-running
-* [ ] Cache angular templates to avoid footprint of multiple template files
-* [ ] Move templates directory to `js/`
+* [x] Inline angular templates to avoid footprint of multiple template files
+* [x] Move templates directory to `js/`
 * [x] Remove `composer.json`
 
 #### Step 2
