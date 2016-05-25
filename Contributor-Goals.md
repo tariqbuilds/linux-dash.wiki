@@ -6,7 +6,7 @@
 * [x] Move templates directory to `js/`
 * [x] Remove `composer.json`
 * [ ] Convert all `.sh` scripts into functions
-* [ ] Add automated process to combine all `.sh` scripts into single file & remove comments
+* [ ] Add automated process to combine all `.sh` scripts into single file
 
 #### Step 2
 * [ ] C++ server support
