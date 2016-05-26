@@ -8,12 +8,12 @@
 * [x] _Remove current animations_
 * [x] _Convert all `.sh` scripts into functions_
 * [ ] ~~Add automated process to combine all `.sh` scripts into single file~~
+* [x] _update & move python server to `server/`_
 * [ ] Refactor JS code
 
 #### Step 2 - New Features
 * [ ] C++ server support
 * [ ] C++ Binary server
-* [x] _update & move python server to `server/`_
 * [ ] Manage list of servers (IP/hostname, name) to switch between
 * [ ] Switch current server from list of servers
 * [ ] Add visual chart/diagram for Disk Partitions module
