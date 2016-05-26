@@ -6,8 +6,8 @@
 * [x] Remove `composer.json`
 * [x] Minimize images in project
 * [x] Remove current animations
-* [ ] Convert all `.sh` scripts into functions
-* [ ] Add automated process to combine all `.sh` scripts into single file
+* [x] Convert all `.sh` scripts into functions
+* [ ] ~Add automated process to combine all `.sh` scripts into single file~
 * [ ] Refactor JS code
 
 #### Step 2 - New Features
