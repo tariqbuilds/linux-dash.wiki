@@ -17,6 +17,9 @@
 * [ ] Manage list of servers (IP/hostname, name) to switch between
 * [ ] Switch current server from list of servers
 * [ ] Add visual chart/diagram for Disk Partitions module
+* [ ] Enable/Disable plugins
+* [ ] Enlarge plugin
+* [ ] Minimize plugins which have no data to display
 
 #### Step 3 - Prepare for Launch
 * [ ] Create a landing page for linux-dash on GitHub Pages
