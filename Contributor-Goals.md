@@ -20,6 +20,7 @@
 * [ ] Enable/Disable plugins
 * [ ] Enlarge plugin
 * [ ] Minimize plugins which have no data to display
+* [ ] Find a better way to display *Schedule Crons* plugin
 
 #### Step 3 - Prepare for Launch
 * [ ] Create a landing page for linux-dash on GitHub Pages
