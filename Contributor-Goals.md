@@ -1,4 +1,4 @@
-#### Step 1
+#### Step 1 - Cleanup
 * [ ] Refactor JS code
 * [x] Minify front-end assets
 * [x] Add gulpfile to help contributors get up-and-running
@@ -7,20 +7,16 @@
 * [x] Remove `composer.json`
 * [ ] Convert all `.sh` scripts into functions
 * [ ] Add automated process to combine all `.sh` scripts into single file
-
-#### Step 2
-* [ ] C++ server support
-* [ ] C++ Binary server
-* [x] update & move python server to `server/`
-
-#### Step 3
-* [ ] Create a landing page for linux-dash on GitHub Pages
-* [ ] Create mock data service for demo (currently using personal $$ on demo server)
 * [x] Minimize images in project
 * [x] Remove current animations
 
-#### Step 4
-Add UI element(s) to:
+#### Step 2 - New Features
+* [ ] C++ server support
+* [ ] C++ Binary server
+* [x] update & move python server to `server/`
+* [ ] Manage list of servers (IP/hostname, name) to switch between
+* [ ] Switch current server from list of servers
 
-* [ ] Manage list of servers (IP/hostname, name)
-* [ ] Switch current server
+#### Step 3 - Prepare for Launch
+* [ ] Create a landing page for linux-dash on GitHub Pages
+* [ ] Create mock data service for demo (currently using personal $$ on demo server)
