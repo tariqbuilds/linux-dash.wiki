@@ -7,7 +7,7 @@
 * [x] Minimize images in project
 * [x] Remove current animations
 * [x] Convert all `.sh` scripts into functions
-* [ ] ~Add automated process to combine all `.sh` scripts into single file~
+* [ ] ~~Add automated process to combine all `.sh` scripts into single file~~
 * [ ] Refactor JS code
 
 #### Step 2 - New Features
