@@ -9,6 +9,7 @@
 * [x] _Convert all `.sh` scripts into functions_
 * [ ] ~~Add automated process to combine all `.sh` scripts into single file~~
 * [x] _update & move python server to `server/`_
+* [ ] Minimize Node.js dependencies
 * [ ] Refactor JS code
 
 #### Step 2 - New Features
