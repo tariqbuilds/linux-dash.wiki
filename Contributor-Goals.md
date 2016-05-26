@@ -16,7 +16,7 @@
 * [x] update & move python server to `server/`
 * [ ] Manage list of servers (IP/hostname, name) to switch between
 * [ ] Switch current server from list of servers
-* [ ] UI-related fixes
+* [ ] Add visual chart/diagram for Disk Partitions module
 
 #### Step 3 - Prepare for Launch
 * [ ] Create a landing page for linux-dash on GitHub Pages
