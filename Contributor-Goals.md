@@ -8,9 +8,11 @@
 * [x] _Remove current animations_
 * [x] _Convert all `.sh` scripts into functions_
 * [ ] ~~Add automated process to combine all `.sh` scripts into single file~~
+  * Ended up being more difficult to understand and tedious. Removed
 * [x] _update & move python server to `server/`_
-* [ ] Minimize Node.js dependencies
-* [ ] Refactor JS code
+* [ ] ~Minimize Node.js dependencies~
+  * Node.js embraces dependencies & OS. No need to go any further
+* [x] Refactor JS code
 
 #### Step 2 - New Features
 * [ ] C++ server support
@@ -25,4 +27,7 @@
 
 #### Step 3 - Prepare for Launch
 * [ ] Create a landing page for linux-dash on GitHub Pages
+  * linux dash is <300kB for the entire distribution
+  * new binary server for embedded and minimalist environments
+  * new features
 * [ ] Create mock data service for demo (currently using personal $$ on demo server)
