@@ -8,7 +8,7 @@
 * [x] _Remove current animations_
 * [x] _Convert all `.sh` scripts into functions_
 * [ ] ~~Add automated process to combine all `.sh` scripts into single file~~
-  * Ended up being more difficult to understand and tedious. Removed
+  * Ended up being more difficult to understand and tedious to maintain
 * [x] _update & move python server to `server/`_
 * [ ] ~~Minimize Node.js dependencies~~
   * Node.js embraces dependencies & OS. No need to go any further
