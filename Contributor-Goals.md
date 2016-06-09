@@ -10,7 +10,7 @@
 * [ ] ~~Add automated process to combine all `.sh` scripts into single file~~
   * Ended up being more difficult to understand and tedious. Removed
 * [x] _update & move python server to `server/`_
-* [ ] ~Minimize Node.js dependencies~
+* [ ] ~~Minimize Node.js dependencies~~
   * Node.js embraces dependencies & OS. No need to go any further
 * [x] Refactor JS code
 
