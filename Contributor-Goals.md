@@ -11,7 +11,7 @@
   * Ended up being more difficult to understand and tedious to maintain
 * [x] _update & move python server to `server/`_
 * [ ] ~~Minimize Node.js dependencies~~
-  * Node.js embraces dependencies & OS. No need to go any further
+  * Node.js embraces dependencies & OSS. No need to go any further
 * [x] _Refactor JS code_
 
 #### Step 2 - New Features
