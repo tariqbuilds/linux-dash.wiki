@@ -27,7 +27,7 @@
 
 #### Step 3 - Prepare for Launch
 * [ ] Create a landing page for linux-dash on GitHub Pages
-  * linux dash is <900KB for the entire distribution (650kb for binary server)
-  * new binary server for embedded and minimalist environments
+  * linux dash is under 400Kb for the entire distribution (all server files + front-end)
+  * new c server for embedded and minimalist environments
   * new features
 * [ ] Create mock data service for demo (currently using personal $$ on demo server)
