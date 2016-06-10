@@ -12,11 +12,11 @@
 * [x] _update & move python server to `server/`_
 * [ ] ~~Minimize Node.js dependencies~~
   * Node.js embraces dependencies & OS. No need to go any further
-* [x] Refactor JS code
+* [x] _Refactor JS code_
 
 #### Step 2 - New Features
-* [x] C++ server support
-* [x] C++ Binary server
+* [x] _C++ server support_
+* [x] _C++ Binary server_
 * [ ] Manage list of servers (IP/hostname, name) to switch between
 * [ ] Switch current server from list of servers
 * [ ] Add visual chart/diagram for Disk Partitions module
