@@ -17,8 +17,12 @@
 #### Step 2 - New Features
 * [x] _C++ server support_
 * [x] _C++ Binary server_
-* [ ] Manage list of servers (IP/hostname, name) to switch between
-* [ ] Switch current server from list of servers
+* [ ] ~~Manage list of servers (IP/hostname, name) to switch between~~
+    * Problem: Each server is on a diff hostname/ip/domain. 
+      * Can't make cross-domain ws/AJAX calls to reload app
+      * User would have to add list of servers to every LD instance (localStorage)
+      * This feature is best reserved for an electron/native app 
+* [ ] ~~Switch current server from list of servers~~
 * [ ] Add visual chart/diagram for Disk Partitions module
 * [ ] Enable/Disable plugins
 * [ ] Enlarge plugin
