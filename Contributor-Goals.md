@@ -26,6 +26,7 @@
 * [x] _Make plugins drag-able_
 * [x] _Make sorted/dragged plugins sticky across sessions_
 * [ ] Hide table-data filter input until user clicks to show it
+* [x] _Make plugins resize-able by user as they see fit_
 * [ ] Enable/Disable plugins
 * [ ] Enlarge plugin
 * [ ] Minimize plugins which have no data to display
