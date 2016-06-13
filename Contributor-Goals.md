@@ -23,11 +23,14 @@
       * User would have to add list of servers to every LD instance (localStorage)
       * This feature is best reserved for an electron/native app 
 * [ ] ~~Switch current server from list of servers~~
-* [ ] Add visual chart/diagram for Disk Partitions module
+* [x] _Make plugins drag-able_
+* [x] _Make sorted/dragged plugins sticky across sessions_
+* [ ] Allow easy resetting of sorted plugin order
 * [ ] Enable/Disable plugins
 * [ ] Enlarge plugin
 * [ ] Minimize plugins which have no data to display
 * [ ] Find a better way to display *Schedule Crons* plugin
+* [ ] Add visual chart/diagram for Disk Partitions module
 
 #### Step 3 - Prepare for Launch
 * [ ] Create a landing page for linux-dash on GitHub Pages
