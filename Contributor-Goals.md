@@ -25,7 +25,7 @@
 * [ ] ~~Switch current server from list of servers~~
 * [x] _Make plugins drag-able_
 * [x] _Make sorted/dragged plugins sticky across sessions_
-* [ ] Allow easy resetting of sorted plugin order
+* [ ] Hide table-data filter input until user clicks to show it
 * [ ] Enable/Disable plugins
 * [ ] Enlarge plugin
 * [ ] Minimize plugins which have no data to display
