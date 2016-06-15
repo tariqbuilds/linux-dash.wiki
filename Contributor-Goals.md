@@ -25,13 +25,13 @@
 * [ ] ~~Switch current server from list of servers~~
 * [x] _Make plugins drag-able_
 * [x] _Make sorted/dragged plugins sticky across sessions_
-* [ ] Hide table-data filter input until user clicks to show it
 * [x] _Make plugins resize-able by user as they see fit_
-* [ ] Enable/Disable plugins
+* [x] Minimize plugins
 * [ ] Enlarge plugin
 * [ ] Minimize plugins which have no data to display
 * [ ] Find a better way to display *Schedule Crons* plugin
 * [ ] Add visual chart/diagram for Disk Partitions module
+* [ ] Hide table-data filter input until user clicks to show it
 
 #### Step 3 - Prepare for Launch
 * [ ] Create a landing page for linux-dash on GitHub Pages
