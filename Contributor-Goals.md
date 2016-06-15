@@ -27,8 +27,9 @@
 * [x] _Make sorted/dragged plugins sticky across sessions_
 * [x] _Make plugins resize-able by user as they see fit_
 * [x] Minimize plugins
-* [ ] Enlarge plugin
-* [ ] Minimize plugins which have no data to display
+* [x] E~nlarge plugin
+* [ ] ~Minimize plugins which have no data to display~~
+  * Bad Idea. Adds no value and conflicts with manually minimized plugin UX
 * [ ] Find a better way to display *Schedule Crons* plugin
 * [ ] Add visual chart/diagram for Disk Partitions module
 * [ ] Hide table-data filter input until user clicks to show it
