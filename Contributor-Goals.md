@@ -40,3 +40,5 @@
   * new c server for embedded and minimalist environments
   * new features
 * [ ] Create mock data service for demo (currently using personal $$ on demo server)
+* [ ] Docs site
+* [ ] Contributor guide
