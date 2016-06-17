@@ -35,10 +35,7 @@
 * [ ] Hide table-data filter input until user clicks to show it
 
 #### Step 3 - Prepare for Launch
-* [ ] Create a landing page for linux-dash on GitHub Pages
-  * linux dash is under 400Kb for the entire distribution (all server files + front-end)
-  * new c server for embedded and minimalist environments
-  * new features
+* [x] _Create a landing page for linux-dash on GitHub Pages_
 * [ ] Create mock data service for demo (currently using personal $$ on demo server)
 * [ ] Docs site
 * [ ] Contributor guide
