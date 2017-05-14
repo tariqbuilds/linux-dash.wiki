@@ -1,43 +1,23 @@
-Welcome to the [linux-dash](https://github.com/afaqurk/linux-dash/) wiki!
+# Linux Dash: Documentation
 
-## Documentation
+## Architecture
 
-### Features
+Linux Dash has 3 main layers: the UI, Server-side wrappers, & the system Data Pipeline.
 
-#### Drag and drop UI
+### UI
+The UI of Linux Dash, as in what the users interact with on their installations (or the demo page), is an Angular 1.3 application. It is a fairly involved application as it is written from scratch and leverages a handful of libraries to accomplish everything you see on Linux Dash. It uses gulp as the build process.
 
-Using the 3 bar hamburger icon on each module (widget) on Linux Dash, you can drag and re-arrange them. 
+The application first checks to see if websockets are supported by the server-side implementation being used *and* the client-side web browser. If websockets are not supported, it falls back to basic HTTP polling.
 
-All of your changes are saved in `LocalStorage`, so your changes will be preserved permanently on that browser for convenience.
+The source code for the UI can be found under [src/js](https://github.com/afaqurk/linux-dash/tree/master/src/js) directory of the project. 
 
-#### Robust UI
+### Server-side
 
-Each of the modules (widgets) on the Linux Dash screen can be: 
+The server-side implementation of Linux Dash is available in several languages (Node.js, Python, Go, & PHP). The reason this approach is taken is because majority of the complexity is in the layer which fetches & processes the system data. This allows the server-side implementations to remain wrappers which serve as simple router applications for funneling requests from the client to the Data Pipeline. 
 
-* minimized to hide it
-* expanded in one click to maximize it
-* adjusted to a custom width
+The source code for the server-side implementations can be found in [app/server/](https://github.com/afaqurk/linux-dash/tree/master/app/server) directory.
 
-These UI features allow you to focus your usage of Linux Dash at any given point to highlight the modules important to you.
+### Data Pipeline
 
-#### Minimal footprint
-
-Linux Dash comes in well under 1MB of source code and only shows data when client browsers request it. Unlike server-side agent processes, Linux Dash does not gather or maintain historical data-sets, allowing its purpose and footprint to remain focused to a smaller surface area.
-
-#### Stack Agnostic
-
-There are several minimal server-side implementations of Linux Dash provided off-the-shelf. You have your choice of Node.js, Python, Go, and PHP. Majority of the complexity behind Linux Dash is in how it gathers the system-level information, allowing the server-side implementations to be limited to a small router-like application. 
-
-This allows users of Linux Dash to not introduce technology stack changes for the sake of a simple monitoring tool. Want your favorite stack to be supported? Simply review the Architecture & Contributor's Guide sections bellow and submit a Pull Request.
-
-#### Real-time
-Linux Dash provides many data-points and data visualizations in real-time. Using websockets (if supported) and on-demand per-module data refresh, the data you see is exactly what your system is reporting as of right now.
-
-Please note that this is as much a feature as it is a limitation on the scope of Linux Dash. If you need historical data aggregation or a more heavyweight server monitoring tool for system analysis, please use one of the plethora of tools and services that do just that. 
-
-
-### [FAQs]()
-
-### [Architecture]()
 ### [Contributor's Guide]()
 
