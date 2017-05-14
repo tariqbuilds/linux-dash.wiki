@@ -1,12 +1,10 @@
-# Linux Dash: Features
-
-## Drag and drop UI
+## Drag and Drop UI
 
 Using the 3 bar hamburger icon on each module (widget) on Linux Dash, you can drag and re-arrange them. 
 
 All of your changes are saved in `LocalStorage`, so your changes will be preserved permanently on that browser for convenience.
 
-## Robust UI
+## Robust Modules
 
 Each of the modules (widgets) on the Linux Dash screen can be: 
 
