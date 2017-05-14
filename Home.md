@@ -1,1 +1,6 @@
-Welcome to the linux-dash wiki!
+# Linux Dash
+
+Table of contents:
+* ### [Features](https://github.com/afaqurk/linux-dash/wiki/Features)
+* ### [Architecture](https://github.com/afaqurk/linux-dash/wiki/Architecture)
+* ### [FAQs](https://github.com/afaqurk/linux-dash/wiki/FAQs)
