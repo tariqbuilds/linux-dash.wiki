@@ -1,47 +1,22 @@
-Welcome to the [linux-dash](http://linuxdash.afaqtariq.com/) wiki!
-
-This project is a drop-in, minimal-dependency web dashboard for linux servers. It provides a web interface for useful linux server information and statistics. 
-
-[Try out the demo!](http://linuxdash.afaqtariq.com)
-
-* [Project Goals](#wiki-project-goals)
-* [Documentation](#wiki-documentation)
-
-## Project Goals
-
-* Visual UX is the **highest** priority
-* Drop-in install
-  * Minimal dependencies to libraries and packages (PHP/Linux packages)
-  * Main page to remain an HTML file
-* Support for:
-  * OS / Linux versions: Debian 6+, RHEL, Fedora, Ubuntu 11.04+, Mint/CentOS
-  * Browsers: Chrome, Safari, Firefox. (latest major releases)
+Welcome to the [linux-dash](https://github.com/afaqurk/linux-dash/) wiki!
 
 ## Documentation
 
-### Stack
+### Features
 
-* **Backend**: Shell scripts 
- * Located in [/server/modules/shell_files](https://github.com/afaqurk/linux-dash/tree/master/server/modules/shell_files)
-* **Middleware**: Node.js, PHP, Go, Python
- * Located in [/server](https://github.com/afaqurk/linux-dash/tree/master/server)
- * Serve as simple routers to the shell scripts
- * Only one platform can be used at a time
-* **Front-end**: AngularJS app 
- * Located in [/js](https://github.com/afaqurk/linux-dash/tree/master/js)
- 
-This application is written in shell scripted back-end, AngularJS front-end (bootstrap, jquery), and very simple middle-ware to allow support for Node.js, PHP, Go, and Python.
+#### Minimal footprint
 
-### List of Current Widgets
+Linux Dash comes in well under 1MB of source code and only shows data when client browsers request it. Unlike server-side agent processes, Linux Dash does not gather or maintain historical data-sets, allowing its purpose and footprint to remain focused to a smaller surface area.
 
-* General info
-* Load Average
-* RAM
-* Disk Usage
-* Users
-* Software
-* IP
-* Internet Speed
-* Online
-* Processes
-* Logs
+#### Stack Agnostic
+
+
+#### Real-time
+#### Drag and drop UI
+#### Customizeable UI 
+
+### [FAQs]()
+
+### [Architecture]()
+### [Contributor's Guide]()
+
