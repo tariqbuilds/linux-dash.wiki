@@ -1,5 +1,3 @@
-# Linux Dash: Architecture
-
 Linux Dash has 3 main layers: the [UI](#ui), [Server-side wrappers](#server-side), & the [system Data Pipeline](#data-pipeline).
 
 ## UI
